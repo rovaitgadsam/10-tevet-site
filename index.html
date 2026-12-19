@@ -41,10 +41,7 @@ p{font-size:clamp(1.05rem,2vw,1.35rem);max-width:760px}
 .nav{position:fixed;z-index:10;bottom:18px;left:18px;display:flex;gap:8px}
 .nav a{background:rgba(15,23,42,.82);color:#fff;text-decoration:none;border:1px solid #ffffff33;padding:10px 14px;border-radius:24px;font-size:.9rem;backdrop-filter:blur(8px)}
 .video-slide{background:linear-gradient(145deg,#10192b 0%,#1c334f 100%)}
-.video-copy{max-width:900px;margin-top:26px}
-.video-copy p{max-width:900px;margin:0 0 18px}
-.video-highlight{border-right:4px solid var(--gold);background:rgba(255,255,255,.06);padding:16px 22px;margin:22px 0;border-radius:10px;font-size:clamp(1.15rem,2.2vw,1.55rem);font-weight:700;color:#fff;max-width:900px}
-.video-frame{position:relative;width:100%;max-width:960px;aspect-ratio:16/9;margin:24px 0 14px;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.18);background:radial-gradient(circle at 30% 25%,#264366,#0d1524);box-shadow:0 20px 50px rgba(0,0,0,.38)}
+.video-frame{position:relative;width:100%;max-width:1060px;aspect-ratio:16/9;margin:24px 0 14px;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.18);background:radial-gradient(circle at 30% 25%,#264366,#0d1524);box-shadow:0 20px 50px rgba(0,0,0,.38)}
 .video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .video-poster{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center}
 .play-btn{appearance:none;border:0;cursor:pointer;background:var(--gold);color:var(--ink);font:inherit;font-size:clamp(1.05rem,2vw,1.25rem);font-weight:800;padding:14px 28px;border-radius:999px;display:inline-flex;align-items:center;gap:10px;box-shadow:0 10px 28px rgba(231,183,91,.35);transition:transform .15s ease,filter .15s ease}
@@ -56,7 +53,7 @@ p{font-size:clamp(1.05rem,2vw,1.35rem);max-width:760px}
 .reload-btn{appearance:none;background:transparent;color:#e2e8f0;border:1px solid rgba(255,255,255,.28);padding:8px 14px;border-radius:20px;font:inherit;font-size:.9rem;cursor:pointer;display:none}
 .reload-btn.show{display:inline-block}
 @media(max-width:700px){.grid{grid-template-columns:1fr}.slide{min-height:100svh;padding:28px 22px}.cover{background-position:58% center}.nav{bottom:10px;left:10px}.nav a{padding:8px 11px}.play-btn{padding:12px 20px}}
-@media print{.nav,.video-frame,.video-actions{display:none}.slide{min-height:100vh;break-after:page}}
+@media print{.nav,.video-frame{display:none}.slide{min-height:100vh;break-after:page}}
 </style>
 </head>
 <body>
@@ -109,11 +106,6 @@ p{font-size:clamp(1.05rem,2vw,1.35rem);max-width:760px}
   <div class="video-actions">
    <button type="button" class="reload-btn" id="reloadCanvaVideo">↻ הפעלה מחדש</button>
    <a class="video-link" href="https://www.canva.com/design/DAHeLCFDzaU/LQMMHsUFcwYM0RLsD4aa6w/view?utm_content=DAHeLCFDzaU&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h0e1f4a7b24#2" target="_blank" rel="noopener noreferrer">פתיחת השקופית המקורית ב-Canva ↗</a>
-  </div>
-  <div class="video-copy">
-   <p>ירושלים לא נפלה בגלל הבבלים. היא נפלה בגלל... תושבי ירושלים. עשרה בטבת מציין את היום שבו צבא בבל הטיל מצור על החומות. אבל המצור הצבאי היה רק השלב הסופי. קדמו לו שנים של שחיתות, עיוורון מנהיגותי, וחברה שקרעה את עצמה לגזרים במאבקי כוח פנימיים.</p>
-   <div class="video-highlight">ירושלים לא נפלה בגלל עוצמת הצבא הבבלי;<br>היא נפלה קודם כל כי היא איבדה את הדבק שהחזיק אותה מבפנים. כשכל שבט וכל קבוצה דאגו רק לעצמם, חומות העיר הפכו לקליפה ריקה.</div>
-   <p>המסר מהסיפור ברור: חומות בטון וצבא חזק לא יספיקו אם נמשיך לפרק את הבית המשותף. כוח של חברה נמדד ביכולת שלה להחזיק שונות ומורכבות מבלי להפוך אנשים בתוכה לאויבים. למעשה, זה תנאי הקיום הראשון שלנו. ואת השיעור הזה, אסור לנו לשכוח.</p>
   </div>
  </div>
 </section>
